@@ -2,14 +2,59 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>小锋｜作品集</title>
+<title>小锋｜视觉设计作品集</title>
 <style>
-body{font-family: sans-serif; background:#243468; color:white; text-align:center; margin-top:80px;}
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Noto Sans SC",sans-serif;}
+body{background:#243468;color:#f0f0f0;line-height:1.7;}
+.container{max-width:1100px;margin:0 auto;padding:60px 24px;}
+header{text-align:center;margin-bottom:80px;}
+h1{font-size:42px;font-weight:300;letter-spacing:2px;}
+.subtitle{margin-top:12px;opacity:0.7;font-size:16px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;}
+.card{background:rgba(255,255,255,0.06);border-radius:12px;overflow:hidden;transition:0.3s ease;}
+.card:hover{transform:translateY(-6px);background:rgba(255,255,255,0.12);}
+.card img{width:100%;height:220px;object-fit:cover;}
+.card-text{padding:18px;}
+.card-title{font-size:18px;margin-bottom:6px;}
+.card-desc{opacity:0.65;font-size:14px;}
+footer{text-align:center;margin-top:90px;opacity:0.55;font-size:14px;}
 </style>
 </head>
 <body>
-<h1>小锋 视觉设计作品集</h1>
-<p>这里之后放你的作品</p>
+<div class="container">
+  <header>
+    <h1>小锋 · 视觉设计</h1>
+    <div class="subtitle">书籍排版 / 品牌Logo / 海报 / 动态视觉</div>
+  </header>
+
+  <div class="grid">
+    <!-- 作品卡片，后面你可以不断复制新增 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/600/243468/ddd?text=作品预览" alt="作品">
+      <div class="card-text">
+        <div class="card-title">项目一</div>
+        <div class="card-desc">这里写项目简介</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/600/243468/ddd?text=作品预览" alt="作品">
+      <div class="card-text">
+        <div class="card-title">项目二</div>
+        <div class="card-desc">这里写项目简介</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/600/243468/ddd?text=作品预览" alt="作品">
+      <div class="card-text">
+        <div class="card-title">项目三</div>
+        <div class="card-desc">这里写项目简介</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 小锋 Design | 作品集
+  </footer>
+</div>
 </body>
 </html>
-S
